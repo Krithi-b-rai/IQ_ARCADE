@@ -1,0 +1,235 @@
+/* Google Fonts in HTML, not here */
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  background: linear-gradient(120deg, #f7b4e8, #fcd8ff, #c7f1e6);
+  display: flex;
+  flex-direction: column;
+  color: #3e2640;
+}
+
+/* NAVBAR (same vibe as landing) */
+.navbar {
+  width: 100%;
+  padding: 1.2rem 4rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: "Playfair Display", serif;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.logo-box {
+  background-color: #ffe0f2;
+  border-radius: 999px;
+  padding: 0.5rem 1.2rem;
+  border: 2px solid #f39ec5;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.logo-text {
+  font-size: 1.4rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.logo-icon {
+  margin-left: 0.4rem;
+}
+
+.navbar-right {
+  display: flex;
+  gap: 1.5rem;
+  font-size: 0.95rem;
+}
+
+.navbar-right a {
+  text-decoration: none;
+  color: #3e2640;
+  position: relative;
+}
+
+.navbar-right a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #f58fb5;
+  transition: width 0.25s ease;
+}
+
+.navbar-right a:hover::after {
+  width: 100%;
+}
+
+/* PAGE LAYOUT */
+.auth-wrapper {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem 3rem;
+}
+
+.auth-card {
+  background: #ffe6f3;
+  border-radius: 26px;
+  padding: 2.5rem 2.3rem;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 16px 35px rgba(0, 0, 0, 0.08);
+  border: 2px solid #f8bfdc;
+}
+
+/* small decorative tag */
+.auth-tag {
+  display: inline-block;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.11em;
+  background: #fcd8ff;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  color: #8b4e7b;
+  margin-bottom: 1rem;
+}
+
+.auth-title {
+  font-family: "Playfair Display", serif;
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+}
+
+.auth-subtitle {
+  font-size: 0.95rem;
+  color: #7a567a;
+  margin-bottom: 1.8rem;
+}
+
+/* FORM */
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  color: #4b2a4f;
+}
+
+.form-input {
+  padding: 0.75rem 0.9rem;
+  border-radius: 999px;
+  border: 1.5px solid #f3a9cd;
+  background: #fff7fc;
+  font-size: 0.9rem;
+  outline: none;
+  transition: border 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.form-input:focus {
+  border-color: #f58fb5;
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(245, 143, 181, 0.2);
+}
+
+/* password helper row */
+.password-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.8rem;
+}
+
+.password-row a {
+  color: #b44d9f;
+  text-decoration: none;
+}
+
+.password-row a:hover {
+  text-decoration: underline;
+}
+
+/* BUTTONS */
+.auth-btn {
+  margin-top: 0.6rem;
+  padding: 0.85rem 1rem;
+  border-radius: 999px;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  cursor: pointer;
+  background: linear-gradient(135deg, #f58fb5, #f8b3c8);
+  color: #fff;
+  box-shadow: 0 8px 18px rgba(243, 142, 182, 0.6);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+}
+
+.auth-btn:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.03);
+  box-shadow: 0 10px 24px rgba(243, 142, 182, 0.7);
+}
+
+.auth-btn:active {
+  transform: translateY(0);
+  box-shadow: 0 4px 10px rgba(243, 142, 182, 0.7);
+}
+
+/* FOOTER TEXT UNDER BUTTON */
+.auth-footer {
+  margin-top: 1.1rem;
+  font-size: 0.85rem;
+  text-align: center;
+  color: #7a567a;
+}
+
+.auth-footer a {
+  color: #b44d9f;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.auth-footer a:hover {
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 640px) {
+  .navbar {
+    padding: 1rem 1.4rem;
+  }
+
+  .auth-card {
+    padding: 2rem 1.6rem;
+  }
+
+  .auth-title {
+    font-size: 1.7rem;
+  }
+}

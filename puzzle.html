@@ -1,0 +1,49 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Puzzle Escape Game</title>
+  <link rel="stylesheet" href="stylePuzzle.css" />
+</head>
+<body>
+  <div class="overlay"></div>
+
+  <div class="game-container">
+    <h1>Puzzle Escape Game</h1>
+
+    <!-- Category Selection -->
+    <div id="categorySelect">
+      <p>Select a Category:</p>
+      <button onclick="selectCategory('Riddles')">Riddles</button>
+      <button onclick="selectCategory('Math')">Math</button>
+      <button onclick="selectCategory('History')">History</button>
+      <button onclick="selectCategory('Science')">Science</button>
+      <button onclick="selectCategory('Sports')">Sports</button>
+      <button onclick="selectCategory('Geography')">Geography</button>
+      <button onclick="selectCategory('Literature')">Literature</button>
+      <button onclick="selectCategory('Technology')">Technology</button>
+    </div>
+
+    <!-- Game Area -->
+    <div id="gameArea" style="display:none;">
+      <p id="timer">Time Left: 90s</p>
+      <p id="puzzle"></p>
+
+      <input type="text" id="answerInput" placeholder="Enter your answer" />
+      <button onclick="checkAnswer()">Submit</button>
+
+      <p id="message"></p>
+      <p id="score">Solved: 0 / 7</p>
+
+      <button onclick="nextPuzzle()">Next Puzzle</button>
+      <button onclick="restartGame()">Change Category</button>
+    </div>
+  </div>
+
+  <canvas id="confettiCanvas"></canvas>
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  <script src="scriptPuzzle.js"></script>
+</body>
+</html>

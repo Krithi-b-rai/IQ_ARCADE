@@ -1,0 +1,142 @@
+ /* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Playfair Display', serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background-color: #b5d86a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #e17ca3; /* pastel pink */
+}
+
+/* Hero Section */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 100vh;
+}
+
+.hero-left {
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; /* Center content horizontally */
+  text-align: center;
+  padding: 60px;
+   background-color: #edb1f1;
+}
+
+.hero-left h1 {
+  font-size: 3.5rem;
+  line-height: 1.2;
+  margin-bottom: 20px;
+   /* background-color: #edb1f1; */
+}
+
+.highlight {
+  background: #fbd1d1; /* pastel pink */
+  padding: 5px 10px;
+  display: inline-block;
+}
+
+.hero-left p {
+  font-size: 1.2rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.btn-primary {
+  background: #e17ca3;
+  color: #fff;
+  text-decoration: none;
+  padding: 15px 40px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-transform: uppercase; /* ALL CAPS */
+  transition: transform 0.2s, background 0.3s;
+  display: inline-block;
+}
+
+.btn-primary:hover {
+  transform: scale(1.1);
+  background: #c95c85;
+}
+
+/* Right side */
+.hero-right {
+  background: #b2e3d7; /* pastel green */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.hero-right img {
+  border-radius: 12px;
+  box-shadow: 0px 5px 20px rgba(0,0,0,0.15);
+  transition: transform 0.3s;
+}
+
+.hero-right img:hover {
+  transform: scale(1.05);
+}
+
+/* .hero-right {
+  background-color: #a8e6cf; /* mint pastel */
+  /* display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;  */
+/* } */
+
+
+ 
+.hero-right {
+  width: 100%;
+  height: 100%;
+}
+
+.hero-right img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* makes sure it fills without distortion */
+  display: block;
+}
+

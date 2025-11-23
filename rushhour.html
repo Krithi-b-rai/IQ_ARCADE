@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Rush Hour - Coding Game</title>
+  <link rel="stylesheet" href="styleRush.css">
+</head>
+<body>
+
+  <!-- Logo screen -->
+  <div id="logo-screen">
+    <div id="logo" onclick="startGame()">
+      <img src="gameimgs/search.png" alt="Rush Hour Logo">
+    </div>
+    <div id="app-name">Rush Hour</div>
+  </div>
+
+  <!-- Game box -->
+  <div id="game-box">
+    <h2>Rush Hour 🕒</h2>
+    <div id="timer">⏳ Time Left: 30s</div>
+    <pre id="code-snippet"></pre>
+    <input type="text" id="answer" placeholder="Type the output">
+    <br>
+    <button onclick="checkAnswer()">Submit</button>
+    <p id="result"></p>
+    <h3 id="score">Score: 0</h3>
+  </div>
+
+  <script src="scriptRush.js"></script>
+</body>
+</html>

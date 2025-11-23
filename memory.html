@@ -1,0 +1,54 @@
+<!-- question-ai-logo
+managemanage
+managemanage
+useruser
+fullfull
+closeclose
+Chat AI
+Hello! Is there any question I can help you with?
+What is the national bird of the United States?
+What can you do?
+Ask AI
+logo
+more -->
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Memory Master</title>
+  <link rel="stylesheet" type="text/css" href="styleMemory.css">
+</head>
+<body>
+
+  <!-- ===== CATEGORY MENU ===== -->
+  <div class="menu" id="menu">
+    <h1>🎓 Memory Master</h1>
+    <h2>Select a Category</h2>
+    <div class="menu-buttons">
+      <button onclick="startGame('fruits')">🍎 Fruits</button>
+      <button onclick="startGame('flags')">🌍 World Flags</button>
+      <button onclick="startGame('science')">⚛️ Science Symbols</button>
+      <button onclick="startGame('programming')">💻 Programming Logos</button>
+    </div>
+  </div>
+
+  <!-- ===== GAME AREA ===== -->
+  <div class="game-area" id="gameArea" style="display: none;">
+    <div class="top-bar">
+      <p>⏱ Time: <span class="timer">0</span> sec</p>
+      <p>🏆 Best: <span class="best-time">--</span> sec</p>
+    </div>
+
+    <h1>Memory Cards</h1>
+    <div class="grid-container"></div>
+    <p>Score: <span class="score">0</span></p>
+
+    <div class="actions">
+      <button onclick="restart()">Restart</button>
+      <button onclick="backToMenu()">Back to Menu</button>
+    </div>
+  </div>
+
+  <script src="scriptMemory.js"></script>
+</body>
+</html>

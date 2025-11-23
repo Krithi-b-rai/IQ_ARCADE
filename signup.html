@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>IQ-Arcade | Sign Up</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="auth-styles.css" />
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="navbar-left">
+      <div class="logo-box">
+        <span class="logo-text">IQ-Arcade</span>
+        <span class="logo-icon">🎮</span>
+      </div>
+    </div>
+    <nav class="navbar-right">
+      <a href="login.html">Log in</a>
+      <a href="signup.html">Sign Up</a>
+    </nav>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="auth-wrapper">
+    <section class="auth-card">
+      <div class="auth-tag">Join the fun</div>
+      <h1 class="auth-title">Create your account</h1>
+      <p class="auth-subtitle">
+        Track your scores, unlock streaks, and level up your cognitive skills. ✨
+      </p>
+
+      <form class="auth-form" action="#" method="post">
+        <div class="form-group">
+          <label for="signup-name">Username</label>
+          <input
+            type="text"
+            id="signup-name"
+            name="username"
+            class="form-input"
+            placeholder="Pick a fun username"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="signup-email">Email</label>
+          <input
+            type="email"
+            id="signup-email"
+            name="email"
+            class="form-input"
+            placeholder="you@example.com"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="signup-password">Password</label>
+          <input
+            type="password"
+            id="signup-password"
+            name="password"
+            class="form-input"
+            placeholder="Create a strong password"
+            required
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="signup-confirm">Confirm Password</label>
+          <input
+            type="password"
+            id="signup-confirm"
+            name="confirm_password"
+            class="form-input"
+            placeholder="Re-enter your password"
+            required
+          />
+        </div>
+
+        <button type="submit" class="auth-btn">Sign Up</button>
+
+        <p class="auth-footer">
+          Already have an account?
+          <a href="login.html">Log in instead</a>
+        </p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
